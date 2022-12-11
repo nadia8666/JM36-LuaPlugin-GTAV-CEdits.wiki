@@ -5,9 +5,9 @@
 Completely overwrites all data on the chosen **Line**
 
 FilePath: path from the directory to a file, ex.
-"Configs\\DebuggingLibrary\\MainConfig.ini" or "CarBoostSystem.ini"
-Line: line to be overwritten in config **FilePath**, can be fetched **Manually** or via **configFileFindLineFromText**.
-Data: new text to be put on **Line**
+"Configs\\DebuggingLibrary\\MainConfig.ini" or "CarBoostSystem.ini"  
+Line: line to be overwritten in config **FilePath**, can be fetched **Manually** or via **configFileFindLineFromText**.  
+Data: new text to be put on **Line**  
 
 ### Returns: nothing
 
