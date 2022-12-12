@@ -3,7 +3,7 @@
 All references to "FilePath" are by default this: Function specific ones are marked with *
 FilePath: path from the directory to a file, ex.
 "Configs\\DebuggingLibrary\\MainConfig.ini" or "CarBoostSystem.ini"    
-<br/><br/>
+<br/><br/><br/><br/>
 
 ## configFileRead(FilePath)
 ### Returns: A table containing every value inside of the .ini configuration file, the **Index** is the value name, with the **Value** ### ## # being... the value
