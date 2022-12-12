@@ -6,7 +6,7 @@ FilePath: path from the directory to a file, ex.
 <br/><br/><br/><br/>
 
 ## configFileRead(FilePath)
-### Returns: A table containing every value inside of the .ini configuration file, the **Index** is the value name, with the **Value** ### ## # being... the value
+### Returns: A table containing every value inside of the .ini configuration file, the **Index** is the value name, with the **Value** being... the value
 
 <br/><br/><br/><br/>
 
